@@ -1,6 +1,7 @@
 # Welcome to the RoadMap
-*Didn't know about Git and Github before creating this project! : |*
+*Didn't know about Git and Github before creating this project! : | That's why there's no previous history.*
 
 ## Next steps
 
-- [ ] Complete the README.md
+- [x] Improve the README.md
+- [ ] Add Contributions and Documentation section to README.md
