@@ -5,3 +5,4 @@
 
 - [x] Improve the README.md
 - [ ] Add Contributions, License and Documentation section to README.md
+- [ ] Add words
