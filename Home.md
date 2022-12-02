@@ -6,3 +6,5 @@
 - [x] Improve the README.md
 - [ ] Add Contributions, License and Documentation section to README.md
 - [x] Add words
+- [ ] Make the website progressive
+- [ ] Add Settings Menu
