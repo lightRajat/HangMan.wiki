@@ -7,5 +7,6 @@
 - [x] Add Contributions, License and Documentation section to README.md
 - [x] Add words
 - [ ] Make the website progressive
-- [ ] Add Settings Menu
+- [x] Add Settings Menu
+- [ ] Add feature- hangman.js will take number range as input to set a word, so that its length lies in that range
 - [x] Fix the typo - change check() to guess() in README.md/Program Flow/9th-point
