@@ -11,3 +11,4 @@
 - [ ] Add feature- hangman.js will take number range as input to set a word, so that its length lies in that range
 - [x] Fix the typo - change check() to guess() in README.md/Program Flow/9th-point
 - [ ] Add a footer having LinkToGitHub and attributions to Git and MDN
+- [ ] Make the difficulty bar translucent
